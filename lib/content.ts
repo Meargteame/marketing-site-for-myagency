@@ -61,7 +61,7 @@ export const header = {
 // Hero — the headline is authored as two lines (keep each line short)
 // ─────────────────────────────────────────────────────────────────────────────
 export const hero = {
-  headlineLines: ["Septic leads,", "not calls."],
+  headlineLines: ["Jobs,", "not calls."],
   subhead:
     "AI lead generation for septic contractors: replacement inquiries screened and booked onto your calendar. You pay when you close.",
   primaryCta: "Book a 15-min call",
