@@ -21,7 +21,7 @@ export const config = {
   formEndpoint: "https://formspree.io/f/your-form-id", // [PLACEHOLDER] form POST endpoint
 
   // Site / SEO
-  siteUrl: "https://groundworkleads.com", // [PLACEHOLDER] canonical production URL
+  siteUrl: "https://groundworkleads.site",
 
   // Analytics — leave blank to disable until you have real IDs
   googleAnalyticsId: "", // [PLACEHOLDER] e.g. "G-XXXXXXXXXX"
@@ -36,12 +36,12 @@ export const config = {
 // SEO / metadata
 // ─────────────────────────────────────────────────────────────────────────────
 export const seo = {
-  title: "Groundwork Leads | Septic replacement jobs, pay when you close",
+  title: "AI Lead Generation for Septic Contractors | Groundwork Leads",
   description:
-    "We run the ads, qualify every lead with AI in 60 seconds, and book only ready-to-buy septic replacement jobs onto your calendar. You quote and close. You pay mostly when the job closes.",
-  ogTitle: "Jobs, not calls. Septic replacement jobs, pay when you close.",
+    "AI lead generation for septic contractors: we run ads, screen replacement inquiries, and book qualified estimates in your service area. Pay when jobs close.",
+  ogTitle: "Septic Replacement Leads, Qualified and Booked | Groundwork Leads",
   ogDescription:
-    "Lead generation built for septic contractors. Qualified appointments on your calendar: not tire kickers, not retainers with nothing to show.",
+    "Lead generation built for septic contractors. AI screens replacement inquiries and books qualified estimates in your service area.",
 };
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -61,9 +61,9 @@ export const header = {
 // Hero — the headline is authored as two lines (keep each line short)
 // ─────────────────────────────────────────────────────────────────────────────
 export const hero = {
-  headlineLines: ["Jobs,", "not calls."],
+  headlineLines: ["Septic leads,", "not calls."],
   subhead:
-    "Septic replacement jobs, screened and booked onto your calendar. You pay when you close.",
+    "AI lead generation for septic contractors: replacement inquiries screened and booked onto your calendar. You pay when you close.",
   primaryCta: "Book a 15-min call",
   imageAlt: "A new septic tank set into a freshly dug trench, lids and risers in place",
 };

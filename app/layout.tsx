@@ -11,6 +11,29 @@ const epilogue = Epilogue({
   display: "swap",
 });
 
+const organizationId = `${config.siteUrl}/#organization`;
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": organizationId,
+      name: "Groundwork Leads",
+      url: config.siteUrl,
+      logo: `${config.siteUrl}/groundwork-leads-logo.svg`,
+    },
+    {
+      "@type": "Service",
+      "@id": `${config.siteUrl}/#septic-contractor-lead-generation`,
+      name: "AI lead generation for septic contractors",
+      serviceType: "Septic contractor marketing and lead generation",
+      provider: { "@id": organizationId },
+      areaServed: { "@type": "Country", name: "United States" },
+      description: seo.description,
+    },
+  ],
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(config.siteUrl),
   title: seo.title,
@@ -53,6 +76,12 @@ export default function RootLayout({
       <body>
         <script
           dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+          }}
         />
         {children}
 
